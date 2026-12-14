@@ -51,8 +51,8 @@
 - 🇨🇳 Chinese
 - 🇫🇷 French
 - 🇩🇪 German
-- 🇬🇷 Greek
 - 🇯🇵 Japanese
+- 🇰🇭 Khmer
 - 🇹🇿 Swahili
 - 🇸🇪 Swedish
 
@@ -76,9 +76,7 @@
 
 ##  Volunteer Work
 - 🌳 *Assistant Scoutmaster* with [Boy Scouts of America](https://scouting.org)
-- 👽 *Field Investigator* with the [Mutual UFO Network](https://mufon.com)
 - 🧑‍⚖️ *Judge of Election* for Altoona's 11th Ward, 1st Precinct
-- 👨‍💼 *Mentor* with [American Corporate Partners](https://acp-usa.org)
 - ⛓️ *Prison Monitor* with the [Pennsylvania Prison Society](https://prisonsociety.org)
 
 
@@ -86,8 +84,6 @@
 - 👨‍👩‍👧‍👦 [American Sociological Association](https://www.asanet.org/)
 - 🧠 [Association for the Advancement of Artificial Intelligence](https://aaai.org/)
 - 🥷 [Association of Former Intelligence Officers](https://www.afio.com/)
-- 🔌 [Institute of Electrical and Electronics Engineers](https://ieee.org)
-- 🤖 [IEEE Computational Intelligence Society](https://cis.ieee.org)
 - 💻 [IEEE Computer Society](https://www.computer.org)
 
 
